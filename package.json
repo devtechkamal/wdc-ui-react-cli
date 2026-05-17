@@ -1,0 +1,13 @@
+{
+  "name": "wdc-ui-react-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "wdc": "./index.js"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "cross-spawn": "^7.0.6",
+    "fs-extra": "^11.3.5"
+  }
+}
